@@ -25,7 +25,7 @@ Student at [Senac RS](https://www.senacrs.com.br)
     <img src="assets/label-now-playing-light.svg" alt="Now Playing" width="138">
   </picture>
   <br>
-  <a href="https://open.spotify.com/track/14ax9R4Kkz5SD3B8fqBSW6"><img src="assets/now-playing.svg" alt="Now playing: Kiss Me, Son of God, by They Might Be Giants. Listen on Spotify" width="480"></a>
+  <a href="https://open.spotify.com/track/6WohVJvZ6RYmYN8Nxl9VHa"><img src="assets/now-playing.svg" alt="Now playing: Os Alquimistas Estão Chegando Os Alquimistas, by Jorge Ben Jor. Listen on Spotify" width="480"></a>
 </p>
 
 <p>
