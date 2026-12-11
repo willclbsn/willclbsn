@@ -14,8 +14,8 @@ Student at [Senac RS](https://www.senacrs.com.br)
   </picture>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,maven,git,github,idea,vscode&theme=dark">
-    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,maven,git,github,idea,vscode&theme=light" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Maven, Git, GitHub, IntelliJ IDEA, VS Code" width="480">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Chibernate%2Cpostgres%2Cmysql%2Cmaven%2Cgit%2Cgithub%2Cidea%2Cvscode&theme=dark">
+    <img src="https://skillicons.dev/icons?i=java%2Cspring%2Chibernate%2Cpostgres%2Cmysql%2Cmaven%2Cgit%2Cgithub%2Cidea%2Cvscode&theme=light" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Maven, Git, GitHub, IntelliJ IDEA, VS Code" width="480">
   </picture>
 </p>
 
