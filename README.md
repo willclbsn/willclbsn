@@ -1,32 +1,39 @@
-## Hey there 👋
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="William Corrêa Lucas, Software Developer" width="498">
+  </picture>
+</p>
 
-I'm William, a Systems Development student at Senac RS. 
+Student at [Senac RS](https://www.senacrs.com.br)
 
-I'm focused on back-end development, I aim to master the full software lifecycle, from logic to deployment.
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-skills-dark.svg">
+    <img src="assets/label-skills-light.svg" alt="Skills" width="69">
+  </picture>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,maven,git,github,idea,vscode&theme=dark">
+    <img src="https://skillicons.dev/icons?i=java,spring,hibernate,postgres,mysql,maven,git,github,idea,vscode&theme=light" alt="Java, Spring, Hibernate, PostgreSQL, MySQL, Maven, Git, GitHub, IntelliJ IDEA, VS Code" width="480">
+  </picture>
+</p>
 
----
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-now-playing-dark.svg">
+    <img src="assets/label-now-playing-light.svg" alt="Now Playing" width="138">
+  </picture>
+  <br>
+  <a href="https://open.spotify.com/track/14ax9R4Kkz5SD3B8fqBSW6"><img src="assets/now-playing.svg" alt="Now playing: Kiss Me, Son of God, by They Might Be Giants. Listen on Spotify" width="480"></a>
+</p>
 
-## 💻 Technologies
-
-**Languages:** ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=java&logoColor=white)
-
-**Frameworks:** ![Spring](https://img.shields.io/badge/-Spring-6DB33F?style=flat-square&logo=spring&logoColor=white) ![Hibernate](https://img.shields.io/badge/-Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
-
-**APIs:** ![REST](https://img.shields.io/badge/-REST-2D2D2D?style=flat-square&logo=postman&logoColor=white) ![JWT](https://img.shields.io/badge/-JWT-000000?style=flat-square&logo=json-web-tokens&logoColor=white) ![OAuth2](https://img.shields.io/badge/-OAuth2-1A1A2E?style=flat-square&logo=auth0&logoColor=white)
-
-**Databases:** ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Testing:** ![JUnit](https://img.shields.io/badge/-JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
-
-**Cloud:** ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-
-**Tools:** ![Git](https://img.shields.io/badge/-Git-black?style=flat-square&logo=git) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Maven](https://img.shields.io/badge/-Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-
-**IDEs:** ![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=flat-square&logo=intellij-idea&logoColor=white) ![VSCode](https://img.shields.io/badge/-VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-
----
-
-## 📲 Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/willclbsn)
-[![Proton Mail](https://img.shields.io/badge/-Proton_Mail-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:willclbsn@proton.me)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-get-in-touch-dark.svg">
+    <img src="assets/label-get-in-touch-light.svg" alt="Get In Touch" width="143">
+  </picture>
+  <br>
+  <a href="https://linkedin.com/in/willclbsn"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="42"></a>&nbsp;
+  <a href="mailto:willclbsn@proton.me"><img src="https://cdn.simpleicons.org/protonmail/6D4AFF" alt="Proton Mail" width="42"></a>
+</p>
