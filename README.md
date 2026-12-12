@@ -19,3 +19,5 @@ Right now I'm building [Quotabits](https://github.com/willclbsn/quotabits), a qu
     </picture>
   </a>
 </p>
+
+You can reach me on [LinkedIn](https://linkedin.com/in/willclbsn) or at [willclbsn@proton.me](mailto:willclbsn@proton.me).
