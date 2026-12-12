@@ -4,3 +4,9 @@
     <img src="assets/header-light.svg" alt="William Corrêa Lucas, Software Developer" width="482">
   </picture>
 </p>
+
+I'm studying Systems Development at [Senac RS](https://www.senacrs.com.br). I write back-end software in Java, with Spring Boot.
+
+Before code, I worked as a ship chandler, a lead development representative and a product data specialist.
+
+Right now I'm building [Quotabits](https://github.com/willclbsn/quotabits), a quotation management system, and picking up a few side quests along the way.
